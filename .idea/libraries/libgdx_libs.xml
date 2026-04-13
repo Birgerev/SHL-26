@@ -1,0 +1,70 @@
+<component name="libraryTable">
+  <library name="libgdx libs">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/annotations-26.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/construo-1.7.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/foojay-resolver-0.9.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-1.13.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-backend-lwjgl3-1.13.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-box2d-1.13.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-box2d-platform-1.13.1-natives-desktop.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-jnigen-loader-2.5.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gdx-platform-1.13.1-natives-desktop.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/gson-2.10.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/jlayer-1.0.1-gdx.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/jorbis-0.0.17.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-3.3.3-natives-windows-x86.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-glfw-3.3.3-natives-windows-x86.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-jemalloc-3.3.3-natives-windows-x86.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-openal-3.3.3-natives-windows-x86.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-opengl-3.3.3-natives-windows-x86.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-linux.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-linux-arm32.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-linux-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-macos.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-macos-arm64.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lwjgl-stb-3.3.3-natives-windows-x86.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/libs/gdx-1.13.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
